@@ -37,18 +37,6 @@ python3 -m venv venv
 source venv/bin/activate
 ```
 
-If you get the following error try running this command: `source venv/bin/activate.fish`
-
-```
-venv/bin/activate (line 40): 'case' builtin not inside of switch block
-case "$(uname)" in
-^~~^
-```
-
-You should now see in your terminal an indicator that you are using a 
-virtual inveronment "(venv)", if you want to exit it without closing the terminal
-run `deactivate`
-
 ### 5. Load the requirements necessary for the project
 
 ```
