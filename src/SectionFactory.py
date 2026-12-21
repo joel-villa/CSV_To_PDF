@@ -57,9 +57,9 @@ class SectionFactory:
                 field_value = field_value[1:-1]
                 # Cleaning data
 
-            if field_setting.contains_hyperlink:
-                # Field value is a hyper link! make it so
-                field_value = f"[{field_value}]({field_value})"
+            if field_setting.contains_hyperlink and (field_value.startswith("http://") or field_value.startswith("https://")):
+                    # Field value is a hyper link! make it so
+                    field_value = f"[{field_value}]({field_value})"
 
             if is_header:
                 # Header value is a special case: no field_name, and need ##
@@ -90,6 +90,7 @@ class SectionFactory:
 
             section = f"{section}{field_str}  \n"
 
+        section = f"{section}<br/>"
         return section
 
 
