@@ -7,7 +7,7 @@ from warnings import warn
 from src.ColumnSetting import ColumnSetting
 
 DEFAULT_SETTING: str = "DEFAULT"
-DEFAULT_HEADER_SIZE: int = 4
+DEFAULT_HEADER_SIZE: int = 0
 DEFAULT_PATH: Path = Path("settings/settings.json")
 
 
@@ -313,13 +313,19 @@ class Setting:
         Returns:
              def_setting (ColumnSetting): The default column setting
         """
-        header_number = 0
         if column == 0:
-            header_number = DEFAULT_HEADER_SIZE
+            return ColumnSetting(
+                name=str(column),
+                col_number=column,
+                header_number=DEFAULT_HEADER_SIZE,
+                read_only=self._read_only,
+                is_bold=True,
+            )
+
         return ColumnSetting(
             name=str(column),
             col_number=column,
-            header_number=header_number,
+            header_number=0,
             read_only=self._read_only,
         )
 
