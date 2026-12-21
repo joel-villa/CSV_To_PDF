@@ -52,3 +52,29 @@ python -m src.main
 - You should be prompted to paste the path to your .csv file and to create settings 
 - A pdf file of the same name as the csv will be created in the same directory that the .csv file lives!
 - Hope this helps!
+
+## If it's Already Installed do this
+
+(1) Change to correct directory
+
+```
+cd <path>/<to>/<directory>
+```
+
+(2) Activate the virtual environment
+
+```
+source venv/bin/activate.fish
+```
+
+OR 
+
+```
+source venv/bin/activate.fish
+```
+
+(3)
+
+```
+python -m src.main
+```
