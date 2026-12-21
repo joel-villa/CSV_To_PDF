@@ -73,7 +73,7 @@ OR
 source venv/bin/activate.fish
 ```
 
-(3)
+(3) Run It
 
 ```
 python -m src.main
